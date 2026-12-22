@@ -1,0 +1,39 @@
+
+.navbar {
+    background-color: #064e3b;
+    color: white;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.logo-icon {
+    font-size: 25px;
+}
+
+.menu {
+    display: flex;
+    gap: 32px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #b8f45b;
+}
